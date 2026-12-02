@@ -130,7 +130,7 @@ Illinois Institute of Technology PhD Thesis Exam
 - [Fast Gaussian Process Regression with Derivative Information using Lattice and Digital Sequences](./presentations/2024_PhDComp_IIT.pdf) @ 2024 Illinois Institute of Technology PhD Comprehensive Exam
 - [Fast Gaussian Process Regression for Smooth Functions using Lattice and Digital Sequences with Matching Kernels](./presentations/2024_HODNKernels_MCQMC.pdf) @ [2024 Monte Carlo and Quasi-Monte Carlo Methods in Scientific Computing Conference](https://uwaterloo.ca/monte-carlo-methods-scientific-computing-conference/)
 - [Walsh Functions and Spaces](./presentations/2024_WalshFunctions_IIT.pdf) @ 2024 Illinois Institute of Technology, Department of Applied Mathematics, Computational Mathematics and Multiscale Seminar
-- [Fast Physics Informed Kernel Methods for Nonlinear PDEs with Unknown Coefficients](./presentations/2024_kernel_PDE_opterator_learning_SampSci.pdf) @ [2024 SampSci Conference](https://sites.google.com/view/sampsci-2024/home?authuser=0)
+- [Fast Physics Informed Kernel Methods for Nonlinear PDEs with Unknown Coefficients](./presentations/2024_kernel_PDE_operator_learning_SampSci.pdf) @ [2024 SampSci Conference](https://sites.google.com/view/sampsci-2024/home?authuser=0)
 - [Fast Gaussian Process Regression with Derivative Information](./presentations/2024_FastGPDerivs_SIAMUQ_MNADay.pdf) @ [2024 SIAM Conference on Uncertainty Quantification](https://www.siam.org/conferences/cm/conference/uq24) and [2024 Midwest Numerical Analysis Day](https://homepage.divms.uiowa.edu/~whan/mwnaday2024.html)
 - [Unified Framework for Quasi-Monte Carlo Software](./presentations/2023_UnifiedQMCSoftware_MCM.pdf) @ [2023 International Conference on Monte Carlo Methods and Applications](https://mcm2023.sciencesconf.org/)
 - [Monte Carlo with QMCPy for Vector Functions of Integrals](./presentations/2023_QMCPy_PyDataChi.pdf) @ [2023 PyData Chicago](https://chicago.pydata.org/)
@@ -179,7 +179,7 @@ Illinois Institute of Technology PhD Thesis Exam
 
 2022 Illinois Institute of Technology Welcome Week Student Research Poster Day
 
-<embed src="./posters/2023_PFGPCredibleIntervals_Own.pdf#view=Fit&zoom=page-fit&toolbar=0&navpanes=0" type="application/pdf" style="width:100%;aspect-ratio:4/3;"/>
+<embed src="./posters/2022_PFGPCredibleIntervals_IIT.pdf#view=Fit&zoom=page-fit&toolbar=0&navpanes=0" type="application/pdf" style="width:100%;aspect-ratio:4/3;"/>
 
 ## QMCPy: Quasi-Monte Carlo Software in Python
 
